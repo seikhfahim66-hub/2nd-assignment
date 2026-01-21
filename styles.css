@@ -1,0 +1,229 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #120022;
+  color: #fff;
+}
+
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 60px;
+}
+
+.logo img {
+  height: 32px;
+}
+
+.nav-links a {
+  margin: 0 20px;
+  text-decoration: none;
+  color: #ddd;
+}
+
+.nav-btn {
+  background: linear-gradient(45deg, #ff00cc, #7f00ff);
+  border: none;
+  padding: 10px 22px;
+  color: #fff;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.hamburger {
+  display: none;
+  font-size: 26px;
+}
+
+
+.hero {
+  background: url("assets/hero-bg.jpg") center/cover no-repeat;
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.podcast-circle {
+  position: relative;
+  width: 160px;
+  margin: auto;
+}
+
+.podcast-circle img {
+  width: 100%;
+}
+
+.badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: #00ff9c;
+  color: #000;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-top: 20px;
+}
+
+.hero p {
+  margin: 15px 0 30px;
+  opacity: 0.8;
+}
+
+.hero-buttons .btn {
+  margin: 0 10px;
+  padding: 12px 22px;
+  border-radius: 25px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.primary {
+  background: linear-gradient(45deg, #ff00cc, #7f00ff);
+  color: #fff;
+}
+
+.secondary {
+  border: 1px solid #7f00ff;
+  color: #fff;
+}
+
+
+.about {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 40px;
+  gap: 20px;
+}
+
+.stat h3 {
+  color: #00ff9c;
+  font-size: 28px;
+}
+
+
+.why {
+  padding: 80px 20px;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.why-card {
+  background: #1d0036;
+  padding: 30px;
+  border-radius: 16px;
+}
+
+.why-card img {
+  height: 36px;
+  margin-bottom: 15px;
+}
+
+.episodes {
+  padding: 80px 20px;
+}
+
+.episode-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.episode-card {
+  background: #1d0036;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.episode-card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.episode-card iframe {
+  width: 100%;
+  height: 200px;
+  margin-top: 10px;
+}
+
+.host {
+  padding: 80px 20px;
+}
+
+.host-box {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  background: #1d0036;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.host-box img {
+  width: 140px;
+  border-radius: 50%;
+}
+
+.socials img {
+  height: 22px;
+  margin-right: 10px;
+}
+
+
+.footer {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer span {
+  color: #ff00cc;
+}
+
+.platforms img {
+  height: 20px;
+  margin: 10px;
+}
+
+
+@media (max-width: 576px) {
+  .nav-links,
+  .nav-btn {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .stats,
+  .why-grid,
+  .episode-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .host-box {
+    flex-direction: column;
+    text-align: center;
+  }
+}
